@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+body{
+    background-color: black;
+}
+
+#Box {
+  width: 100%;
+  min-height: 100vh;
+  background: #000000;
+  overflow-y: auto;
+}
+
+#Background {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 200px;
+  height: auto;
+  z-index: 1;
+}
+
+#tital {
+  text-align: center;
+  padding: 20px;
+}
+
+#Boxinput {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+#inputBox {
+  z-index: 3;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+#inputBox h1 {
+  margin-bottom: 10px;
+}
+
+#inputBox p {
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 15px;
+  display: block;
+}
+
+.inbox {
+  display: flex;
+  gap: 12px;
+  margin: 8px 0 18px;
+  flex-wrap: wrap;
+  justify-content: right;
+}
+
+.inbox label{
+    cursor: pointer;
+}
+.inbox input[type="radio"]{
+    cursor: pointer;
+}
+
+.inbox input[type="number"] {
+  width: 90px;
+  padding: 6px;
+  border: none;
+  outline-style: none;
+  color: black;
+}
+.inbox input::placeholder{
+    color: black;
+}
+
+#Bu {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#chake {
+  font-size: 22px;
+  padding: 10px 20px;
+  border-color: transparent;
+  background: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  text-shadow: 2px 2px 3px rgb(0, 0, 0,0.7);
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#chake:hover {
+  transform: translateY(-5px);
+  border-color: white;
+  background-color: black;
+  color: white;
+}
+
+#resultBox {
+  margin-top: 25px;
+  font-size: 20px;
+  text-align: center;
+  font-weight: bold;
+}

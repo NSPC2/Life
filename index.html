@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Life Expectancy Calculator</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="Box">
+
+  <img src="b2.png" id="Background" alt="Background">
+
+  <div id="tital">
+    <h1>Life Expectancy Calculator</h1>
+    <h4>For fun & education only — not medical advice.</h4>
+  </div>
+
+  <div id="Boxinput">
+    <div id="inputBox">
+
+      <h1>Enter Your Details</h1>
+      <p>Answer a few questions to calculate your estimated lifespan.</p>
+
+      <!-- DOB -->
+      <label>Date of birth:</label>
+      <div class="inbox">
+        <input type="number" id="day" placeholder="DD" min="1" max="31">
+        <input type="number" id="month" placeholder="MM" min="1" max="12">
+        <input type="number" id="year" placeholder="YYYY" min="1900" max="2100">
+      </div>
+
+      <!-- Gender -->
+      <label>Gender:</label>
+      <div class="inbox">
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+      </div>
+
+      <!-- Smoker -->
+      <label>Are you a smoker?</label>
+      <div class="inbox">
+        <label><input type="radio" name="smoker" value="yes"> Yes</label>
+        <label><input type="radio" name="smoker" value="no"> No</label>
+      </div>
+
+      <!-- Alcohol -->
+      <label>Do you drink alcohol?</label>
+      <div class="inbox">
+        <label><input type="radio" name="alcohol" value="yes"> Yes</label>
+        <label><input type="radio" name="alcohol" value="no"> No</label>
+      </div>
+
+      <!-- Exercise -->
+      <label>How often do you exercise?</label>
+      <div class="inbox">
+        <label><input type="radio" name="exercise" value="never"> Never</label>
+        <label><input type="radio" name="exercise" value="sometimes"> Sometimes</label>
+        <label><input type="radio" name="exercise" value="regular"> Regularly</label>
+      </div>
+
+      <div id="Bu">
+        <button id="chake">Calculate</button>
+      </div>
+
+      <div id="resultBox"></div>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
